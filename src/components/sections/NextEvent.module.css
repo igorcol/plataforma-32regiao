@@ -12,10 +12,10 @@
   left: 50%;
   top: 50%;
   transform: translate(-50%, -50%);
-  width: clamp(460px, 52vw, 860px);
+  width: clamp(560px, 52vw, 860px);
   aspect-ratio: 1 / 1;
-  background: url("/emblema.png") center / contain no-repeat;
-  opacity: 0.05;
+  background: url("/assets/Emblema_32.png") center / contain no-repeat;
+  opacity: 0.08;
   pointer-events: none;
   user-select: none;
 }

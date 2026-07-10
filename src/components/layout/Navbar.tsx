@@ -56,7 +56,7 @@ export function Navbar() {
               ))}
             </nav>
             <div className={styles.actions}>
-              <a href="#not-found" className={styles.cta}>
+              <a href="/not-found" className={styles.cta}>
                 Acessar
               </a>
             </div>

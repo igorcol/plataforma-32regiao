@@ -3,9 +3,10 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   overflow: hidden;
-  padding-bottom: clamp(110px, 15vh, 170px);
+  padding-top: clamp(96px, 13vh, 150px);
+  padding-bottom: clamp(80px, 11vh, 140px);
 }
 
 /* ---- Camada de mídia ---- */
@@ -278,8 +279,8 @@
   left: 0;
   right: 0;
   bottom: -1px;
-  height: clamp(70px, 10vw, 130px);
+  height: clamp(120px, 15vw, 200px);
   background: var(--color-cream);
-  clip-path: polygon(0 100%, 100% 0, 100% 100%, 0 100%);
+  clip-path: polygon(0 58%, 100% 0, 100% 100%, 0 100%);
   z-index: 4;
 }
