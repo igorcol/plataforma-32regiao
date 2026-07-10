@@ -7,10 +7,6 @@
   background: rgba(12, 59, 36, 0.96);
   backdrop-filter: blur(10px);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.28);
-  padding: 22px 0;
-  transition: padding 0.35s ease;
-}
-.scrolled {
   padding: 10px 0;
 }
 .inner {

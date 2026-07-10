@@ -12,15 +12,7 @@ const NAV_LINKS = [
 ];
 
 export function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   // Menu aberto: trava o scroll do fundo e fecha no Esc
   useEffect(() => {
@@ -38,7 +30,7 @@ export function Navbar() {
 
   return (
     <>
-      <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
+      <header className={styles.header}>
         <div className={styles.inner}>
           <a href="#" className={styles.brand} aria-label="32ª Região — início">
             <Image
@@ -64,11 +56,8 @@ export function Navbar() {
               ))}
             </nav>
             <div className={styles.actions}>
-              <a href="#mcr" className={styles.mcr}>
-                Área do MCR
-              </a>
-              <a href="#quero-ser" className={styles.cta}>
-                Quero ser DeMolay
+              <a href="#not-found" className={styles.cta}>
+                Acessar
               </a>
             </div>
           </div>
